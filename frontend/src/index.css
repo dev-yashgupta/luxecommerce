@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  /* ── Brand Colors ── */
+  --color-primary: #b90041;
+  --color-primary-container: #df2457;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #fffbff;
+  --color-inverse-primary: #ffb2ba;
+  --color-primary-fixed: #ffd9dc;
+  --color-primary-fixed-dim: #ffb2ba;
+  --color-on-primary-fixed: #400011;
+  --color-on-primary-fixed-variant: #910031;
+
+  /* ── Surface Colors ── */
+  --color-surface: #f9f9f9;
+  --color-surface-bright: #f9f9f9;
+  --color-surface-dim: #dadada;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f3f4;
+  --color-surface-container: #eeeeee;
+  --color-surface-container-high: #e8e8e8;
+  --color-surface-container-highest: #e2e2e2;
+  --color-surface-variant: #e2e2e2;
+  --color-surface-tint: #bd0043;
+  --color-inverse-surface: #2f3131;
+  --color-inverse-on-surface: #f0f1f1;
+
+  /* ── On-Surface Colors ── */
+  --color-on-surface: #1a1c1c;
+  --color-on-surface-variant: #5b4042;
+  --color-on-background: #1a1c1c;
+  --color-background: #f9f9f9;
+
+  /* ── Outline ── */
+  --color-outline: #8f6f72;
+  --color-outline-variant: #e3bdc0;
+
+  /* ── Secondary ── */
+  --color-secondary: #5a5d73;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #dbdef8;
+  --color-on-secondary-container: #5e6177;
+  --color-secondary-fixed: #dee1fa;
+  --color-secondary-fixed-dim: #c2c5de;
+  --color-on-secondary-fixed: #161b2d;
+  --color-on-secondary-fixed-variant: #42465a;
+
+  /* ── Tertiary ── */
+  --color-tertiary: #575c67;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #707580;
+  --color-on-tertiary-container: #fefcff;
+  --color-tertiary-fixed: #dee2ef;
+  --color-tertiary-fixed-dim: #c2c6d3;
+  --color-on-tertiary-fixed: #171c25;
+  --color-on-tertiary-fixed-variant: #424751;
+
+  /* ── Error ── */
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  /* ── Font ── */
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  }
+  .icon-fill {
+    font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+.animate-delay-1 { animation-delay: 0.2s; opacity: 0; }
+.animate-delay-2 { animation-delay: 0.4s; opacity: 0; }
+.animate-delay-3 { animation-delay: 0.6s; opacity: 0; }
