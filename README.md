@@ -1,3 +1,6 @@
+### https://luxecommerce-8kpr.onrender.com/
+
+
 # LuxeCommerce — Full Stack E-Commerce
 
 A complete fashion e-commerce platform with Node.js/Express backend + MongoDB.
@@ -11,15 +14,6 @@ A complete fashion e-commerce platform with Node.js/Express backend + MongoDB.
 ### 1. Install dependencies
 ```bash
 npm install
-```
-
-### 2. Configure environment
-Edit `.env` (already created):
-```
-PORT=5000
-MONGO_URI=mongodb://localhost:27017/luxecommerce
-JWT_SECRET=luxecommerce_super_secret_jwt_key_2024
-JWT_EXPIRE=7d
 ```
 
 ### 3. Seed the database
